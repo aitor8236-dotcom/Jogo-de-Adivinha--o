@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo de Adivinhação</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❓</text></svg>">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎮 Jogo de Adivinhação</h1>
+        <p class="instrucoes">Adivinhe o número entre 1 e 100!</p>
+        
+        <div class="game-info">
+            <p>Tentativas restantes: <span id="tentativas">5</span></p>
+        </div>
+
+        <div class="input-group">
+            <input type="number" id="palpite" min="1" max="100" placeholder="Digite seu palpite">
+            <button id="btnChutar">Chutar</button>
+        </div>
+
+        <div id="mensagem" class="mensagem"></div>
+        <div id="historico" class="historico"></div>
+
+        <button id="btnReiniciar" class="btn-reiniciar" style="display: none;">Jogar Novamente</button>
+    </div>
+
+    <footer class="rodape">
+        <p>&copy; 2026 Aitor Fernandez. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
